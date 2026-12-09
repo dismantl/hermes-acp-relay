@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     container:
       # Keep equal to the digest in .forgejo/workflows/ci.yml.
-      image: nousresearch/hermes-agent@sha256:1baa7699ef3578af3292b740558f413459adb486b546192367da782877e7d547
+      image: nousresearch/hermes-agent@sha256:f990faa486dcc365a8ac2e7751059926aab05c20780c3d13c802895a913a0eb7
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
