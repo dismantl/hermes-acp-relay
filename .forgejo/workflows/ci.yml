@@ -13,7 +13,7 @@ jobs:
       # The hermes-agent image production builds the relay on. acab-ansible's
       # Hermes promotion moves this digest; keep it equal to the one in
       # .github/workflows/ci.yml.
-      image: nousresearch/hermes-agent@sha256:84b5589e6e1127305f2843b2568a4b27506d9ceb94a1aa89e78c1cda9cfb5118
+      image: nousresearch/hermes-agent@sha256:0da3703087b4e8d8382b02259be16d0741dcadd8427fb0cfa7c85370a9fb0a80
     steps:
       - name: Check out repository
         uses: https://data.forgejo.org/actions/checkout@v7
